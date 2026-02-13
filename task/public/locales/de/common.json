@@ -1,0 +1,18 @@
+{
+  "appTitle": "Mehrsprachige Dokumentation",
+  "searchPlaceholder": "Dokumentation durchsuchen",
+  "editThisPage": "Diese Seite bearbeiten",
+  "feedbackPrompt": "War diese Seite hilfreich?",
+  "feedbackSuccess": "Danke für dein Feedback!",
+  "languageLabel": "Sprache",
+  "versionLabel": "Version",
+  "tableOfContents": "Inhaltsverzeichnis",
+  "noResults": "Keine Ergebnisse gefunden",
+  "themeToggle": "Thema wechseln",
+  "languages": {
+    "en": "English",
+    "es": "Español",
+    "fr": "Français",
+    "de": "Deutsch"
+  }
+}
